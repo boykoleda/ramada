@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+ <meta charset="UTF-8" />
+ <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+ <title>Ramada Экскурсионное Бюро Казань — Экскурсии по Казани и Татарстану</title>
+
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+ scroll-behavior: smooth;
+ touch-action: manipulation;
+ overscroll-behavior: none;
+}
+body {
+ font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+ background-color: #f5fafa;
+ color: #222;
+ line-height: 1.6;
+}
+
+nav {
+ background-color: #4CAF50;
+ display: flex;
+ justify-content: center;
+ flex-wrap: wrap;
+}
+.button {
+ color: white;
+ padding: 10px 20px;
+ text-decoration: none;
+ font-weight: bold;
+ transition: background 0.3s;
+ background-color: #4CAF50;
+ border-radius: 30px;
+ margin: 5px;
+ display: inline-block;
+}
+.button:hover { background-color: #388E3C; }
+
+/* ---------- SLIDER HERO ---------- */
+.hero {
+ position: relative;
+ height: 65vh;
+ min-height: 430px;
+ overflow: hidden;
+ display: flex;
+ justify-content: center;
+ align-items: center;
+}
+
+.slides-wrapper {
+ position: absolute;
+ top: 0;
+ left: 0;
+ width: 100%;
+ height: 100%;
+ overflow: hidden;
+ z-index: 1;
+}
+
+.slides-wrapper img {
+ position: absolute;
+ top: 0;
+ left: 0;
+ width: 100%;
+ height: 100%;
+ object-fit: cover;
+ display: none;
+}
+
+.slides-wrapper img.active {
+ display: block;
+}
+
+.hero-text {
+ position: relative;
+ z-index: 10;
+ background: rgba(255,255,255,0.88);
+ padding: 25px 35px;
+ border-radius: 14px;
+ text-align: center;
+}
+
+.hero-text h1 {
+ font-size: 5rem;
+ font-weight: 800;
+ margin-bottom: 10px;
+ color: #000;
+}
+
+.hero-line {
+ font-size: 2rem;
+ margin-bottom: 5px;
+ color: #000;
+}
+
+.hero-sub {
+ font-size: 1.2rem;
+ color: #000;
+}
+
+@media (max-width: 600px) {
+ .hero-text h1 { font-size: 2.6rem; }
+ .hero-line { font-size: 1.3rem; }
+ .hero-sub { font-size: 0.95rem; }
+}
+
+/* ---------- ОСТАЛЬНЫЕ БЛОКИ ---------- */
+
+.container {
+ max-width: 1200px;
+ margin: 40px auto;
+ padding: 0 20px;
+}
+.section-title {
+ font-size: 1.6em;
+ margin-bottom: 20px;
+ text-align: center;
+ color: #4CAF50;
+}
+
+.excursions-widget-wrapper {
+ background: white;
+ padding: 20px;
+ border-radius: 10px;
+ box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+#excursion-widget-container {
+ font-family: "Segoe UI", "Roboto", "Helvetica Neue", sans-serif;
+ font-size: 16px;
+ line-height: 1.7;
+ color: #333;
+ border: 6px double #4CAF50;
+ padding: 20px;
+ background: url('https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Tatar_ornament.svg/800px-Tatar_ornament.svg.png') repeat;
+ background-size: 120px;
+ background-color: #f0fafa;
+ box-shadow: 0 0 10px rgba(0,0,0,0.1);
+ border-radius: 12px;
+ margin: 20px 0;
+}
+
+.footer-buttons {
+ text-align: center;
+ margin: 30px 0;
+}
+.footer-buttons a {
+ display: inline-block;
+ background-color: #4CAF50;
+ color: white;
+ padding: 10px 20px;
+ border-radius: 30px;
+ margin: 5px;
+ text-decoration: none;
+ font-weight: bold;
+ transition: background 0.3s;
+}
+.footer-buttons a:hover { background-color: #388E3C; }
+
+footer {
+ background-color: #388E3C;
+ color: white;
+ text-align: center;
+ padding: 15px;
+ font-size: 0.8em;
+}
+
+#powered-by { display: none; }
+
+.departure-block {
+ background-color: #ffffff;
+ padding: 40px 20px;
+ text-align: center;
+ border-top: 3px solid #4CAF50;
+}
+
+.departure-block img {
+ max-width: 100%;
+ height: auto;
+ margin-top: 20px;
+ border-radius: 10px;
+ box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.bus-photo-block {
+ display: flex;
+ gap: 20px;
+ justify-content: center;
+ flex-wrap: wrap;
+ margin-top: 30px;
+}
+.bus-photo-block img {
+ flex: 1;
+ max-width: 48%;
+ border-radius: 10px;
+ box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+ object-fit: cover;
+}
+</style>
+</head>
+
+<body>
+
+<!-- ---------- HERO + SLIDER ---------- -->
+<div class="hero">
+
+ <div class="slides-wrapper">
+ <img src="https://tatar-tur.ucoz.net/1460745080-1-.jpg" class="active">
+ <img src="https://hotelamsterdam.ucoz.net/kazan-3227834.jpg">
+ <img src="https://hotelamsterdam.ucoz.net/kazan-2825615.jpg">
+ <img src="https://hotelamsterdam.ucoz.net/temple-4981094-1-.jpg">
+ <img src="https://hotelamsterdam.ucoz.net/city-1479947.jpg">
+ </div>
+
+ <div class="hero-text">
+ <h1>Экскурсии</h1>
+ <p class="hero-line">по Казани и Татарстану!</p>
+ <p class="hero-sub">Авторские туры, аккредитованные гиды и незабываемые впечатления</p>
+ </div>
+
+</div>
+
+<!-- ---------- WIDGET ---------- -->
+<div class="excursions-widget-wrapper">
+ <div id="excursion-widget-container"></div>
+</div>
+
+<script>
+(function () {
+ var script = document.createElement('script');
+ script.src = 'https://ekskursii-kazani.ru/widget.js';
+ script.async = true;
+ script.onload = function () {
+ Widget.init({
+ apiUrl: 'https://ekskursii-kazani.ru/api/widget/articles',
+ token: '47|5KXBRsbKmnDujvSxQMZxkbO9EtZwY8QRvLHvnDa9c76549de',
+ containerId: 'excursion-widget-container',
+ userId: 88,
+ showKeyboard: false
+ });
+
+ const observer = new MutationObserver(() => {
+ const els = document.querySelectorAll("#excursion-widget-container div");
+ els.forEach(el => {
+ if (el.innerText.includes('ООО "Экскурсионное бюро Казань"')) {
+ el.remove();
+ }
+ });
+ });
+ observer.observe(document.getElementById("excursion-widget-container"), { childList: true, subtree: true });
+ };
+ document.head.appendChild(script);
+})();
+</script>
+
+<div class="footer-buttons">
+ <a href="#excursion-widget-container" class="button">Смотреть популярные экскурсии</a>
+ <a href="#departure-location" class="button">Место отправления</a>
+</div>
+
+<div class="container" id="about">
+ <h2 class="section-title">О нас</h2>
+ <p>Экскурсионное Бюро Казань — это ваш надежный гид по невероятному миру Татарстана. Мы предлагаем эксклюзивные авторские туры, которые познакомят вас с историей, культурой и природой нашего региона. Наша команда опытных гидов, истинных энтузиастов своего дела, гарантирует, что ваше путешествие будет наполнено яркими впечатлениями и незабываемыми эмоциями.
+ <br><br><strong>Почему стоит выбрать именно нас?</strong>
+ <br><br>✔ Индивидуальный подход 
+ <br>✔ Профессионализм и забота 
+ <br>✔ Безупречное качество 
+ <br>✔ Культура и аутентичность
+ <br>✔ Бесплатное бронирование
+ <br>✔ Комфортабельные автобусы
+ <br>✔ Аккредитованные гиды
+ <br>✔ Бесплатный радиогид для лучшей слышимости экскурсовода
+ <br><br>Экскурсионное Бюро Казань — вы получите не просто экскурсии, а целое путешествие по пяти чувствам, которое оставит в вашем сердце частичку нашего прекрасного региона.</p>
+</div>
+
+<div class="container">
+ <h2 class="section-title">Наш транспорт</h2>
+ <div class="bus-photo-block">
+ <img src="https://xn----7sbaj9b1ablbd6jb.xn--p1ai/WhatsApp_Image_2025-06-02_at_20.30.42-1-.jpeg">
+ <img src="https://xn----7sbaj9b1ablbd6jb.xn--p1ai/WhatsApp_Image_2025-06-02_at_20.30.42.jpeg">
+ </div>
+</div>
+
+<div class="departure-block" id="departure-location">
+ <h2 class="section-title">Место отправления</h2>
+ <p>Наши экскурсии начинаются в самом сердце города на улице Баумана — у входа в гостиницу «Шаляпин и Богоявленской Колокольни», напротив станции метро «Площадь Тукая». Удобное местоположение позволяет легко добраться из любой точки Казани.</p>
+ <img src="https://tatar-tur.ucoz.net/WhatsApp_Image_2025-04-28_at_12.52.15.jpeg">
+ <div class="footer-buttons" style="margin-top: 30px;">
+ <a href="#excursion-widget-container" class="button">Смотреть популярные экскурсии</a>
+ </div>
+</div>
+
+<footer>
+ <p>&copy;️ 2025 Экскурсионное Бюро Казань. Все права защищены.</p>
+</footer>
+
+<!-- ---------- SLIDER SCRIPT ---------- -->
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+ const slides = document.querySelectorAll('.slides-wrapper img');
+ let current = 0;
+
+ function next() {
+ current = (current + 1) % slides.length;
+ slides.forEach((img, i) => img.classList.toggle('active', i === current));
+ }
+ setInterval(next, 5000);
+});
+</script>
+
+<div id="powered-by">$POWERED_BY$</div>
+
+</body>
+</html>
